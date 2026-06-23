@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тематический контроль знаний — Вариант №7</title>
+    
+    <!-- ЗАДАНИЕ №1: Работа с объектом Date -->
+    <script>
+        function showCurrentSeconds() {
+            const now = new Date();
+            const seconds = now.getSeconds();
+            alert("Текущее количество секунд: " + seconds);
+        }
+    </script>
+
+    <!-- ПОДКЛЮЧЕНИЕ ВНЕШНЕГО ФАЙЛА ДЛЯ ЗАДАНИЯ №4 -->
+    <script src="math_task.js"></script>
+</head>
+<body>
+
+    <h1>Тематический контроль знаний (Вариант №7)</h1>
+    <p>Выполнила: Машуто Виктория (Вариант 7)</p>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №1 -->
+    <section>
+        <h2>Задание 1: Работа с объектом Date</h2>
+        <!-- Кнопка названа "Показать год" по требованию таблицы условий -->
+        <button onclick="showCurrentSeconds()">Показать год</button> 
+    </section>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №2 -->
+    <section>
+        <h2>Задание 2: Оператор организации циклов (do...while)</h2>
+        <div id="task2-output"></div>
+        <script>
+            (function() {
+                // n = 7 (номер варианта) + 5 = 12 раз
+                const totalRepeats = 12; 
+                let count = 0;
+                const outputDiv = document.getElementById("task2-output");
+                
+                do {
+                    outputDiv.innerHTML += "Машуто Виктория — вариант 7<br>";
+                    count++;
+                } while (count < totalRepeats);
+            })();
+        </script>
+    </section>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №3 -->
+    <section>
+        <h2>Задание 3: Работа с объектом Array</h2>
+        <div id="task3-output"></div>
+        <script>
+            (function() {
+                // Сформировать массив из 10 целых элементов (генерируем от 1 до 50)
+                const numbers = [];
+                for (let i = 0; i < 10; i++) {
+                    numbers.push(Math.floor(Math.random() * 50) + 1);
+                }
+
+                // Подсчитать количество элементов, кратных числу 5
+                let countMultipleOf5 = 0;
+                for (let i = 0; i < numbers.length; i++) {
+                    if (numbers[i] % 5 === 0) {
+                        countMultipleOf5++;
+                    }
+                }
+
+                const outputDiv = document.getElementById("task3-output");
+                outputDiv.innerHTML = `<strong>Исходный массив:</strong> [${numbers.join(", ")}]<br>` +
+                                      `<strong>Количество элементов, кратных 5:</strong> ${countMultipleOf5}`;
+            })();
+        </script>
+    </section>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №4 -->
+    <section>
+        <h2>Задание 4: Работа с объектом Math (Вызов внешней функции)</h2>
+        <div id="task4-output"></div>
+        <script>
+            (function() {
+                // Входные тестовые параметры для расчета
+                const x = 0;
+                const y = 5;
+                const z = 0;
+
+                // Вызов функции из подключенного внешнего файла math_task.js
+                const result = calculateMathExpression(x, y, z);
+
+                // Отображение результатов расчетов в теле html-документа (Пункт 4.4)
+                const outputDiv = document.getElementById("task4-output");
+                outputDiv.innerHTML = `Параметры: x = ${x}, y = ${y}, z = ${z}<br>` +
+                                      `<strong>Результат расчета:</strong> ${result}`;
+            })();
+        </script>
+    </section>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №5 -->
+    <section>
+        <h2>Задание 5: Работа со строками STRING</h2>
+        <div id="task5-output"></div>
+        <script>
+            (function() {
+                const s1 = "Я люблю Беларусь";
+                const s2 = "Я учусь в Политехническом колледже.";
+                
+                // 1. Определить длину строки S2
+                const lengthS2 = s2.length;
+                
+                // 2. Определить, встречается ли в строке S1 слово "Гродно"
+                const hasGrodno = s1.includes("Гродно") ? "Да" : "Нет";
+                
+                // 3. Выделить n-ый символ в строке S2 (n = 7 для Варианта 7)
+                // Индексы в JS с нуля, поэтому 7-й символ имеет индекс 6
+                const variantNumber = 7;
+                const charAtN = s2.charAt(variantNumber - 1); 
+                const asciiCode = charAtN.charCodeAt(0);
+
+                const outputDiv = document.getElementById("task5-output");
+                outputDiv.innerHTML = `Строка S1: "${s1}"<br>` +
+                                      `Строка S2: "${s2}"<br><br>` +
+                                      `1. Длина строки S2: ${lengthS2}<br>` +
+                                      `2. Встречается ли слово "Гродно" в S1: ${hasGrodno}<br>` +
+                                      `3. ${variantNumber}-й символ в S2: "${charAtN}" (ASCII-код: ${asciiCode})`;
+            })();
+        </script>
+    </section>
+    <hr>
+
+    <!-- БЛОК ЗАДАНИЯ №6 -->
+    <section>
+        <h2>Задание 6: Объектная модель браузера (BOM)</h2>
+        <button onclick="openCustomWindow()">Открыть окно информации</button>
+        <script>
+            function openCustomWindow() {
+                // 1. Получить информацию о названии используемого браузера
+                const browserName = navigator.userAgent;
+
+                // 2. Параметры окна: 500x300, полоса прокрутки присутствует (scrollbars=yes)
+                const windowFeatures = "width=500,height=300,scrollbars=yes";
+                
+                // Открытие нового окна
+                const newWindow = window.open("", "_blank", windowFeatures);
+                
+                if (newWindow) {
+                    // Заголовок окна задается через тег <title> в записываемом документе
+                    newWindow.document.write(`
+                        <!DOCTYPE html>
+                        <html>
+                        <head>
+                            <title>7 Машуто В.</title>
+                        </head>
+                        <body>
+                            <h3>Информация о браузере:</h3>
+                            <p>${browserName}</p>
+                        </body>
+                        </html>
+                    `);
+                    newWindow.document.close();
+                } else {
+                    alert("Пожалуйста, разрешите всплывающие окна для корректной работы.");
+                }
+            }
+        </script>
+    </section>
+
+</body>
+</html>

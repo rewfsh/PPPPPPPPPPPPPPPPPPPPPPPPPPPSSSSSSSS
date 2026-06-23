@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="верстка, лабораторная работа, flexbox, фиксированный макет, резиновый макет, адаптивный макет">
+    <title>Лабораторная работа по верстке</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="task-section">
+        <h2 class="section-main-title">Задание 1: Фиксированная верстка (Ширина 1280px)</h2>
+        
+        <div class="fixed-container">
+            
+<header class="layout-header bg-1">
+    <div class="logo">Логотип</div>
+   
+    <nav class="top-nav">
+        <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Каталог</a></li>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Доставка</a></li>
+            <li><a href="#">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+            <div class="fixed-grid">
+                <div class="grid-block block-1 bg-2">Блок 1</div>
+                <div class="grid-block block-2 bg-3">Блок 2</div>
+                <div class="grid-block block-3 bg-4">Блок 3</div>
+                <div class="grid-block block-4 bg-5">Блок 4</div>
+                <div class="grid-block block-5 bg-6">Блок 5</div>
+                <div class="grid-block block-6 bg-7">Бlock 6</div>
+            </div>
+
+            <footer class="layout-footer bg-8">
+                <div class="copyright">© 2026 Вариант №9. Все права защищены.</div>
+                <div class="socials">
+                    <a href="#">VK</a> | <a href="#">Telegram</a>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+
+   
+    
+
+
+
+
+
+
+
+    <section class="task-section">
+        <h2 class="section-main-title">Задание 2: Резиновая верстка (Ширина 100%)</h2>
+        
+        <div class="fluid-container">
+            <header class="layout-header bg-1">
+                <div class="logo">Логотип</div>
+                <nav class="top-nav">
+                    <ul>
+                        <li><a href="#">Главная</a></li>
+                        <li><a href="#">Каталог</a></li>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+           
+            <div class="fluid-grid">
+                <div class="grid-block fluid-b1 bg-2">Блок 1</div>
+                <div class="grid-block fluid-b2 bg-3">Блок 2</div>
+                <div class="grid-block fluid-b3 bg-4">Блок 3</div>
+                <div class="grid-block fluid-b4 bg-5">Блок 4</div>
+                <div class="grid-block fluid-b5 bg-6">Блок 5</div>
+                <div class="grid-block fluid-b6 bg-7">Блок 6</div>
+            </div>
+
+            <footer class="layout-footer bg-8">
+                <div class="copyright">Подвал</div>
+                
+            </footer>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="task-section">
+    <h2 class="section-main-title">Задание №3 АДАПТИВНАЯ ВЕРСТКА (Карточка товара + Форма заказа)</h2>
+    
+    <div class="z3-adaptive-container">
+        
+        <!-- ШАПКА -->
+        <header class="z3-header">
+            <div class="logo">LOGO</div>
+            <button class="z3-burger-menu" id="burgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="z3-nav-links" id="navMenu">
+                <a href="#">Главная</a>
+                <a href="#">Каталог</a>
+                <a href="#">Контакты</a>
+            </nav>
+        </header>
+
+        <!-- ОСНОВНАЯ СЕТКА -->
+        <div class="z3-layout-grid">
+            
+            <!-- ЛЕВАЯ КОЛОНКА (блоки 1, 2, 3) → пустые или можно оставить инфо -->
+            <div class="z3-col-left">
+                <div class="z3-block z3-b1">1</div>
+                <div class="z3-block z3-b2">2</div>
+                <div class="z3-block z3-b3">3</div>
+            </div>
+
+            <!-- ЦЕНТРАЛЬНЫЙ БЛОК (4) → КАРТОЧКА ТОВАРА из Задания 4 -->
+            <div class="z3-block z3-b4 z3-product-card-wrapper">
+                <div class="z3-product-card">
+                    <h2 class="z3-product-title">Зонт трость Радуга</h2>
+                    <div class="z3-product-columns">
+                        <!-- Галерея -->
+                        <div class="z3-product-gallery">
+                            <div class="z3-main-image-box">
+                                <div class="z3-image-ribbons">
+                                    <span class="z3-ribbon z3-ribbon-blue">Хиты продаж</span>
+                                    <span class="z3-ribbon z3-ribbon-orange">По акции</span>
+                                </div>
+                                <button type="button" class="z3-wishlist-heart">♡</button>
+                                <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600" alt="Зонт" class="z3-main-product-photo">
+                            </div>
+                            <div class="z3-thumbnails">
+                                <div class="z3-thumb active"></div>
+                                <div class="z3-thumb"></div>
+                                <div class="z3-thumb"></div>
+                                <div class="z3-thumb"></div>
+                            </div>
+                        </div>
+                        <!-- Информация -->
+                        <div class="z3-product-info">
+                            <div class="z3-rating-stock">
+                                <div class="z3-stars">★★★★<span class="z3-star-empty">★</span></div>
+                                <div class="z3-stock">✓ Есть в наличии</div>
+                            </div>
+                            <div class="z3-price-block">
+                                <div class="z3-price-current">19.90 руб.</div>
+                                <div class="z3-price-old">29.9</div>
+                            </div>
+                            <div class="z3-counter-block">
+                                <div class="z3-counter">
+                                    <button type="button" class="z3-counter-btn">−</button>
+                                    <input type="text" value="1" class="z3-counter-input" readonly>
+                                    <button type="button" class="z3-counter-btn">+</button>
+                                </div>
+                                <div class="z3-total">Сумма: 19.90 руб.</div>
+                            </div>
+                            <div class="z3-actions">
+                                <button type="button" class="z3-btn-cart">🛒 В корзину</button>
+                                <button type="button" class="z3-btn-oneclick">Купить в 1 клик</button>
+                            </div>
+                            <button type="button" class="z3-btn-cheaper">Нашли дешевле?</button>
+                            <div class="z3-shipping">
+                                <h4>📍 Доставка по Минску</h4>
+                                <ul>
+                                    <li>Курьером - сегодня, 4 руб. <span class="z3-help">?</span></li>
+                                    <li>Самовывоз — сегодня, бесплатно</li>
+                                    <li><a href="#">О доставке по Беларуси</a> <span class="z3-help">?</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ПРАВАЯ КОЛОНКА (блоки 5, 6) → ФОРМА ОФОРМЛЕНИЯ ЗАКАЗА из Задания 5 -->
+            <div class="z3-col-right">
+                <div class="z3-block z3-b5 z3-checkout-form-wrapper">
+                    <div class="z3-checkout-form">
+                        <h3 class="z3-checkout-title">Оформление заказа</h3>
+                        <div class="z3-checkout-notice">
+                            Заполните простую форму и наши менеджеры свяжутся с вами
+                        </div>
+                        <form action="#" class="z3-checkout-form-fields">
+                            <div class="z3-form-field">
+                                <label>Ваше имя: <span class="z3-red-star">*</span></label>
+                                <input type="text" class="z3-form-field-input" required>
+                            </div>
+                            <div class="z3-form-field">
+                                <label>Телефон: <span class="z3-red-star">*</span></label>
+                                <input type="tel" class="z3-form-field-input" required>
+                            </div>
+                            <div class="z3-form-field">
+                                <label>E-mail:</label>
+                                <input type="email" class="z3-form-field-input">
+                            </div>
+                            <div class="z3-form-field">
+                                <label>Адрес доставки:</label>
+                                <input type="text" class="z3-form-field-input">
+                            </div>
+                            <div class="z3-form-field">
+                                <label>Комментарий:</label>
+                                <textarea class="z3-form-field-textarea" rows="2"></textarea>
+                            </div>
+                            <button type="submit" class="z3-checkout-submit">ОФОРМИТЬ ЗАКАЗ</button>
+                            <div class="z3-required-label">
+                                <span class="z3-grey-star">*</span> - Обязательные поля
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="z3-block z3-b6 z3-order-summary-wrapper">
+                    <div class="z3-order-summary">
+                        <div class="z3-summary-header">
+                            <h4>Ваш заказ</h4>
+                            <a href="#" class="z3-change-link">изменить</a>
+                        </div>
+                        <div class="z3-summary-item">
+                            <div class="z3-summary-name">Зонт трость Радуга</div>
+                            <div class="z3-summary-price-line">
+                                <span>от 19.90 руб. х 1</span>
+                                <span class="z3-summary-cost">19.90</span>
+                            </div>
+                        </div>
+                        <div class="z3-summary-total">
+                            <span>Итого:</span>
+                            <span class="z3-total-price">19.90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ПОДВАЛ -->
+        <footer class="z3-block z3-footer">© 2026 Все права защищены</footer>
+
+    </div>
+</section>
+
+    <section class="task-section">
+        <h2 class="section-main-title">Задание 4: Карточка товара с адаптивной графикой</h2>
+        
+        <div class="fullwidth-product-card">
+            <h2 class="full-product-title">Зонт трость Радуга</h2>
+            <div class="product-columns-container">
+                <div class="product-gallery-side">
+                    <div class="main-image-box">
+                        <div class="image-ribbons">
+                            <span class="ribbon ribbon-blue">Хиты продаж</span>
+                            <span class="ribbon ribbon-orange">По акции</span>
+                        </div>
+                        <button type="button" class="wishlist-heart-btn">♡</button>
+                        <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600" alt="Зонт" class="flexible-img main-product-photo">
+                    </div>
+                    <div class="product-thumbnails-row">
+                        <div class="thumb-item active-thumb"></div>
+                        <div class="thumb-item"></div>
+                        <div class="thumb-item"></div>
+                        <div class="thumb-item"></div>
+                    </div>
+                </div>
+                <div class="product-info-side">
+                    <div class="rating-stock-line">
+                        <div class="stars-rating">★★★★<span class="star-empty">★</span></div>
+                        <div class="stock-status-active">✓ Есть в наличии</div>
+                    </div>
+                    <div class="interactive-purchase-panel">
+                        <div class="price-section">
+                            <div class="price-current-red">19.90 руб.</div>
+                            <div class="price-old-crossed">29.9</div>
+                        </div>
+                        <div class="counter-and-calculation">
+                            <div class="ui-quantity-counter">
+                                <button type="button" class="counter-btn">−</button>
+                                <input type="text" value="1" class="counter-input-field" readonly>
+                                <button type="button" class="counter-btn">+</button>
+                            </div>
+                            <div class="calculated-total-label">Сумма: 19.90 руб.</div>
+                        </div>
+                        <div class="action-buttons-group">
+                            <button type="button" class="btn-add-to-cart">🛒 В корзину</button>
+                            <button type="button" class="btn-buy-one-click">Купить в 1 клик</button>
+                        </div>
+                    </div>
+                    <div class="cheaper-found-row">
+                        <button type="button" class="btn-cheaper-dialog">Нашли дешевле?</button>
+                    </div>
+                    <div class="shipping-info-box">
+                        <h4 class="shipping-main-title">📍 Доставка по Минску</h4>
+                        <ul class="shipping-details-list">
+                            <li>Курьером - сегодня, стоимость: 4 руб. <span class="help-tooltip">?</span></li>
+                            <li>Самовывоз из наших <span class="highlight-orange-text">магазинов</span> в Минске — сегодня, бесплатно.</li>
+                            <li><a href="#" class="belarus-shipping-link">О доставке по Беларуси</a> <span class="help-tooltip">?</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="task-section">
+        <h2 class="section-main-title">Задание 5: Единая двухколоночная форма оформления заказа</h2>
+        
+        <div class="checkout-main-wrapper">
+            <header class="checkout-main-header">
+                <h2 class="checkout-main-title">Оформление заказа</h2>
+                <div class="checkout-breadcrumbs">Главная &nbsp;›&nbsp; Корзина &nbsp;›&nbsp; <span class="active-crumb-text">Оформление заказа</span></div>
+            </header>
+            
+            <div class="checkout-flex-form-container">
+                
+                <div class="checkout-fields-column-b5">
+                    <div class="orange-border-notice">
+                        Заполните простую форму и наши менеджеры свяжутся с вами, ответят на любые вопросы и подготовят счет на оплату
+                    </div>
+                    
+                    <form action="#" class="checkout-real-form">
+                        <div class="form-input-group">
+                            <label class="input-field-label">Ваше имя: <span class="red-star">*</span></label>
+                            <input type="text" class="rounded-form-input" required>
+                        </div>
+                        
+                        <div class="form-input-group">
+                            <label class="input-field-label">Телефон: <span class="red-star">*</span></label>
+                            <input type="tel" class="rounded-form-input" required>
+                        </div>
+                        
+                        <div class="form-input-group">
+                            <label class="input-field-label">Название компании:</label>
+                            <input type="text" class="rounded-form-input">
+                        </div>
+                        
+                        <div class="form-input-group">
+                            <label class="input-field-label">E-mail:</label>
+                            <input type="email" class="rounded-form-input">
+                        </div>
+                        
+                        <div class="form-input-group">
+                            <label class="input-field-label">Адрес доставки:</label>
+                            <input type="text" class="rounded-form-input">
+                        </div>
+                        
+                        <div class="form-input-group">
+                            <label class="input-field-label">Комментарий к заказу:</label>
+                            <textarea class="rounded-form-textarea" rows="4"></textarea>
+                        </div>
+                        
+                        <div class="form-bottom-actions">
+                            <button type="submit" class="orange-submit-btn">ОФОРМИТЬ ЗАКАЗ</button>
+                            <div class="fields-legend-label">
+                                <span class="grey-circle-star">*</span> - Обязательные поля
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                
+                <div class="checkout-summary-column-b6">
+                    <div class="summary-header-row">
+                        <h3 class="summary-block-title">Ваш заказ</h3>
+                        <a href="#" class="change-order-link">изменить</a>
+                    </div>
+                    
+                    <div class="summary-product-item">
+                        <div class="summary-item-name">Полуструктурный «горизонтальная линия»</div>
+                        <div class="summary-item-pricing-line">
+                            <span class="summary-item-calc">от 3 490 р. х 1</span>
+                            <span class="summary-item-cost">3 490</span>
+                        </div>
+                    </div>
+                    
+                    <div class="summary-total-footer-row">
+                        <span class="total-label-text">Итого:</span>
+                        <span class="total-price-value">3 490</span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const burger = document.getElementById('burgerBtn');
+        const menu = document.getElementById('navMenu');
+
+        if (burger && menu) {
+            burger.addEventListener('click', () => {
+               
+                menu.classList.toggle('is-open');
+            });
+        }
+    });
+</script>
+</body>
+</html>

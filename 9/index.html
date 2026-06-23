@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Практическая работа по JS</title>
+
+    <script>
+        console.log("Способ №2: Скрипт из тега <head> успешно выполнен.");
+    </script>
+</head>
+<body>
+
+    <h1>Практическая работа по JavaScript</h1>
+    <p>Откройте консоль браузера (F12 -> Console), чтобы увидеть результаты работы скриптов.</p>
+
+    <button onclick="alert('Способ №1: Клик по кнопке вызвал встроенный JS!')">
+        Нажми меня (Способ №1)
+    </button>
+
+    <script src="https://cloudflare.com"></script>
+
+    <script>
+        console.log("Способ №4: Скрипт в конце body выполнен.");
+
+        window.alert("Запуск демонстрации скриптов!");
+        
+        let userName = window.prompt("Как вас зовут?", "Гость");
+        if (userName === null) userName = "Незнакомец";
+
+        let runDemo = window.confirm(userName + ", хотите запустить демонстрацию операторов в консоли?");
+
+
+        if (runDemo) {
+            console.log("--- СТАРТ ДЕМОНСТРАЦИИ ОПЕРАТОРОВ ---");
+
+            // 1. Оператор IF
+            let score = 85;
+            if (score >= 90) {
+                console.log("Оператор if: Отлично");
+            } else if (score >= 70) {
+                console.log("Оператор if: Хорошо"); // Сработает это
+            } else {
+                console.log("Оператор if: Удовлетворительно");
+            }
+
+            // 2. Оператор SWITCH
+            let dayNumber = 2;
+            switch(dayNumber) {
+                case 1: console.log("Switch: Понедельник"); break;
+                case 2: console.log("Switch: Вторник"); break; // Сработает это
+                default: console.log("Switch: Другой день");
+            }
+
+            // 3. Цикл FOR
+            console.log("Цикл FOR (от 1 до 3):");
+            for (let i = 1; i <= 3; i++) {
+                console.log("  Шаг: " + i);
+            }
+
+            // 4. Цикл WHILE
+            console.log("Цикл WHILE (пока итератор < 3):");
+            let wCount = 0;
+            while(wCount < 3) {
+                console.log("  W-Шаг: " + wCount);
+                wCount++;
+            }
+
+            // 5. Цикл DO...WHILE
+            console.log("Цикл DO...WHILE:");
+            let dCount = 10;
+            do {
+                console.log("  Выполнится 1 раз, хоть условие ложно (dCount = " + dCount + ")");
+                dCount++;
+            } while(dCount < 5);
+
+            // 6. Оператор BREAK
+            console.log("Цикл с BREAK (выход на числе 3 из 5):");
+            for(let k = 1; k <= 5; k++) {
+                if (k === 3) {
+                    console.log("  Встретили 3 -> BREAK!");
+                    break;
+                }
+                console.log("  Число: " + k);
+            }
+
+            // 7. Оператор CONTINUE
+            console.log("Цикл с CONTINUE (пропуск четных чисел от 1 до 5):");
+            for(let n = 1; n <= 5; n++) {
+                if (n % 2 === 0) {
+                    continue; // Пропускаем четные
+                }
+                console.log("  Нечетное число: " + n);
+            }
+
+            // 8. Оператор RETURN (внутри функции)
+            function sumElements(a, b) {
+                return a + b; // Возврат значения
+                console.log("Этот код никогда не выполнится"); 
+            }
+            let total = sumElements(12, 8);
+            console.log("Результат функции с оператором RETURN (12 + 8): " + total);
+
+            console.log("--- КОНЕЦ ДЕМОНСТРАЦИИ ---");
+        } else {
+            console.log("Демонстрация отменена пользователем.");
+        }
+    </script>
+</body>
+</html>
